@@ -1,0 +1,1 @@
+# akilli-ilac-hatirlatma
